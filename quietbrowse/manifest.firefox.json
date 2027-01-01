@@ -111,16 +111,6 @@
         "path": "rules_opt_adguard-tracking_p3.json"
       },
       {
-        "id": "quiet_opt_adguard-tracking_p4",
-        "enabled": false,
-        "path": "rules_opt_adguard-tracking_p4.json"
-      },
-      {
-        "id": "quiet_opt_adguard-tracking_p5",
-        "enabled": false,
-        "path": "rules_opt_adguard-tracking_p5.json"
-      },
-      {
         "id": "quiet_opt_peterlowe_p1",
         "enabled": true,
         "path": "rules_opt_peterlowe_p1.json"
